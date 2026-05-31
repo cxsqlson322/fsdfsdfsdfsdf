@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Контакты - TrendSpace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="contacts-header">
+        <div class="header-content">
+            <h1><i class="fas fa-paper-plane"></i> Связь с создателем</h1>
+            <p class="subtitle">Трендсеттер и мем-инженер</p>
+        </div>
+        
+        <nav class="main-nav">
+            <ul class="nav-grid">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="gallery.html" class="nav-link"><i class="fas fa-camera"></i> Галерея</a></li>
+                <li><a href="contacts.html" class="nav-link active"><i class="fas fa-envelope"></i> Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contacts-container">
+        <!-- ИНФОРМАЦИОННАЯ КАРТОЧКА -->
+        <section class="info-card">
+            <div class="card-header">
+                <div class="avatar">
+                    <i class="fas fa-user-astronaut"></i>
+                </div>
+                <h2>Ионкин Тимофей</h2>
+                <p class="specialization">
+                    <i class="fas fa-bolt"></i> 
+                    Мем-инженер & Тренд-аналитик
+                </p>
+            </div>
+            
+            <div class="card-body">
+                <div class="info-grid">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div class="info-content">
+                            <span class="info-label">Email</span>
+                            <a href="mailto:timofey@trendspace.ru">timofey@trendspace.ru</a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <div class="info-content">
+                            <span class="info-label">Геолокация</span>
+                            <span class="info-value">Москва, Россия (UTC+3)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div class="info-content">
+                            <span class="info-label">Часы работы</span>
+                            <span class="info-value">Пн-Пт: 10:00-22:00</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-brain"></i>
+                        <div class="info-content">
+                            <span class="info-label">Специализация</span>
+                            <span class="info-value">Брейнроты, мем-экономика, вирусный контент</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-section">
+                    <h3>Социальные сети</h3>
+                    <div class="social-grid">
+                        <a href="#" class="social-link telegram">
+                            <i class="fab fa-telegram-plane"></i>
+                            <span>Telegram</span>
+                        </a>
+                        <a href="#" class="social-link vk">
+                            <i class="fab fa-vk"></i>
+                            <span>VKontakte</span>
+                        </a>
+                        <a href="#" class="social-link discord">
+                            <i class="fab fa-discord"></i>
+                            <span>Discord</span>
+                        </a>
+                        <a href="#" class="social-link instagram">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ФОРМА ОБРАТНОЙ СВЯЗИ -->
+        <section class="feedback-section">
+            <h2><i class="fas fa-pen-to-square"></i> Написать сообщение</h2>
+            <p class="form-intro">Заполните форму, и я отвечу в ближайшее время</p>
+            
+            <form class="feedback-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">
+                        <i class="fas fa-user"></i>
+                        Имя <span class="required-star">*</span>
+                    </label>
+                    <input type="text" id="name" name="name" 
+                           placeholder="Как к вам обращаться?" 
+                           class="form-input" 
+                           required 
+                           minlength="2"
+                           maxlength="50">
+                    <span class="input-hint">Обязательное поле, минимум 2 символа</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">
+                        <i class="fas fa-at"></i>
+                        Email <span class="required-star">*</span>
+                    </label>
+                    <input type="email" id="email" name="email" 
+                           placeholder="example@domain.com" 
+                           class="form-input" 
+                           required>
+                    <span class="input-hint">На этот адрес придёт ответ</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">
+                        <i class="fas fa-tag"></i>
+                        Тема сообщения
+                    </label>
+                    <select id="subject" name="subject" class="form-select">
+                        <option value="" disabled selected>Выберите тему</option>
+                        <option value="trend">Предложить тренд</option>
+                        <option value="bug">Сообщить об ошибке</option>
+                        <option value="collab">Сотрудничество</option>
+                        <option value="question">Вопрос о сайте</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">
+                        <i class="fas fa-comment"></i>
+                        Сообщение <span class="required-star">*</span>
+                    </label>
+                    <textarea id="message" name="message" 
+                              placeholder="Опишите ваш вопрос, предложение или идею..." 
+                              class="form-textarea" 
+                              required 
+                              minlength="10"
+                              maxlength="1000"></textarea>
+                    <span class="input-hint">Минимум 10 символов, максимум 1000</span>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="consent" required>
+                        <span class="checkbox-custom"></span>
+                        <span class="checkbox-text">
+                            Я согласен на обработку персональных данных 
+                            <span class="required-star">*</span>
+                        </span>
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    Отправить сообщение
+                </button>
+            </form>
+        </section>
+
+        <!-- ДОПОЛНИТЕЛЬНЫЙ БЛОК - FAQ и инструкция -->
+        <section class="info-additional">
+            <div class="info-columns">
+                <div class="faq-section">
+                    <h3><i class="fas fa-question-circle"></i> Часто задаваемые вопросы</h3>
+                    <ul class="faq-list">
+                        <li class="faq-item">
+                            <div class="faq-question">
+                                <i class="fas fa-chevron-right"></i>
+                                Как предложить мем?
+                            </div>
+                            <div class="faq-answer">
+                                Заполните форму выше, выберите тему "Предложить тренд" и прикрепите ссылку
+                            </div>
+                        </li>
+                        <li class="faq-item">
+                            <div class="faq-question">
+                                <i class="fas fa-chevron-right"></i>
+                                Как быстро вы отвечаете?
+                            </div>
+                            <div class="faq-answer">
+                                Обычно отвечаю в течение 24 часов в рабочее время
+                            </div>
+                        </li>
+                        <li class="faq-item">
+                            <div class="faq-question">
+                                <i class="fas fa-chevron-right"></i>
+                                Можно ли сотрудничать?
+                            </div>
+                            <div class="faq-answer">
+                                Да, всегда открыт к коллаборациям и интересным проектам
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="instruction-section">
+                    <h3><i class="fas fa-compass"></i> Инструкция по связи</h3>
+                    <div class="instruction-steps">
+                        <div class="step">
+                            <span class="step-number">1</span>
+                            <div class="step-content">
+                                <h4>Выберите удобный способ</h4>
+                                <p>Форма обратной связи или соцсети</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">2</span>
+                            <div class="step-content">
+                                <h4>Опишите ваш вопрос</h4>
+                                <p>Чем подробнее, тем быстрее решим</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">3</span>
+                            <div class="step-content">
+                                <h4>Получите ответ</h4>
+                                <p>Отвечаю максимально быстро</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="availability-badge">
+                        <i class="fas fa-circle"></i>
+                        <span>Сейчас онлайн - отвечаю быстро</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="contacts-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 TrendSpace - Ионкин Тимофей</p>
+            <p class="footer-quote">"Мем - искусство, тренд - наука"</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо за сообщение! Я отвечу вам в ближайшее время.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

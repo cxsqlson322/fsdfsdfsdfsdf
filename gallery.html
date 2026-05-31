@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея - TrendSpace</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="gallery-header">
+        <div class="header-content">
+            <h1><i class="fas fa-images"></i> Фотогалерея</h1>
+ <p class="subtitle">Коллекция изображений по теме: <span class="theme-name">Трендов</span></p>
+        </div>
+        
+        <nav class="main-nav">
+            <ul class="nav-grid">
+                <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="gallery.html" class="nav-link active"><i class="fas fa-camera"></i> Галерея</a></li>
+                <li><a href="contacts.html" class="nav-link"><i class="fas fa-info-circle"></i> О проекте</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="gallery-container">
+        <div class="controls-panel">
+            <div class="stats">
+                <span class="stat-item">
+                    <i class="fas fa-image"></i>
+                    Изображений: <span id="image-counter">0</span>
+                </span>
+                <span class="stat-item">
+                    <i class="fas fa-heart"></i>
+                    Всего лайков: <span id="total-likes">0</span>
+                </span>
+            </div>
+            
+            <div class="view-controls">
+                <button id="grid-view" class="view-btn active">
+                    <i class="fas fa-th"></i> Сетка
+                </button>
+                <button id="list-view" class="view-btn">
+                    <i class="fas fa-list"></i> Список
+                </button>
+            </div>
+        </div>
+   <div class="filters">
+            <h3><i class="fas fa-filter"></i> Фильтры:</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="nature">Не актуально</button>
+                <button class="filter-btn" data-filter="city">актуально</button>
+                <button class="filter-btn" data-filter="people">Человек</button>
+            </div>
+        </div>
+        
+        <!-- ГАЛЕРЕЯ С ИСПОЛЬЗОВАНИЕМ CSS GRID -->
+        <div class="gallery-grid" id="image-gallery">
+            <article class="image-card" data-category="nature">
+        <div class="card-image">
+            <img src="lmages/brainrot.jpeg"
+                 alt="Брейнроты"
+                 class="gallery-img"
+                 loading="lazy">
+            <div class="image-overlay">
+     <button class="like-btn" data-id="1">
+                    <i class="far fa-heart"></i>
+                    <span class="like-count">0</span>
+                </button>
+                <button class="zoom-btn">
+                    <i class="fas fa-expand"></i>
+                </button>
+            </div>
+        </div>
+        <div class="card-content">
+            <h3 class="image-title">Самая главный тренд 2026 фото в цвете</h3>
+            <p class="image-date"><i class="far fa-calendar"></i> 1 июня 2026</p>
+            <p class="image-description">На видео изображен шимпанзини бананини, фото реальное, он единственный в своем роде существующий брейнрот</p>
+            <div class="image-tags">
+                <span class="tag">Нейросеть</span>
+                <span class="tag">актуально</span>
+            </div>
+        </div>
+    </article>
+<article class="image-card" data-category="city">
+        <div class="card-image">
+            <img src="lmages/tuborosho.jpeg" 
+                 alt="tuborosho"
+                 class="gallery-img"
+                 loading="lazy">
+            <div class="image-overlay">
+                <button class="like-btn" data-id="2">
+                    <i class="far fa-heart"></i>
+                    <span class="like-count">0</span>
+                </button>
+                <button class="zoom-btn">
+                    <i class="fas fa-expand"></i>
+                </button>
+            </div>
+        </div>
+        <div class="card-content">
+            <h3 class="image-title">Популярный чел</h3>
+            <p class="image-date"><i class="far fa-calendar"></i> 20 марта 2024</p>
+            <p class="image-description">Популярный чел</p>
+            <div class="image-tags">
+                <span class="tag">Чел</span>
+                <span class="tag">актуально</span>
+            </div>
+        </div>
+    </article>
+<article class="image-card" data-category="city">
+        <div class="card-image">
+            <img src="lmages/mellstroy.jpeg" 
+                 alt="mellstroy"
+                 class="gallery-img"
+                 loading="lazy">
+            <div class="image-overlay">
+                <button class="like-btn" data-id="2">
+                    <i class="far fa-heart"></i>
+                    <span class="like-count">0</span>
+                </button>
+                <button class="zoom-btn">
+                    <i class="fas fa-expand"></i>
+                </button>
+            </div>
+        </div>
+        <div class="card-content">
+            <h3 class="image-title">Богатый чел</h3>
+            <p class="image-date"><i class="far fa-calendar"></i> 20 марта 2024</p>
+            <p class="image-description">Ну там бембембем и много прикольчиков, еще он там богатый казик рекламит</p>
+            <div class="image-tags">
+                <span class="tag">Человек</span>
+                <span class="tag">актуально</span>
+            </div>
+        </div>
+    </article>
+<article class="image-card" data-category="city">
+        <div class="card-image">
+            <img src="lmages/litvin.jpeg" 
+                 alt="litvin"
+                 class="gallery-img"
+                 loading="lazy">
+            <div class="image-overlay">
+                <button class="like-btn" data-id="2">
+                    <i class="far fa-heart"></i>
+                    <span class="like-count">0</span>
+                </button>
+                <button class="zoom-btn">
+                    <i class="fas fa-expand"></i>
+                </button>
+            </div>
+        </div>
+        <div class="card-content">
+            <h3 class="image-title">Ровный пацык</h3>
+            <p class="image-date"><i class="far fa-calendar"></i> 20 марта 2024</p>
+            <p class="image-description">Больше ли тебе стольки ли лет?</p>
+            <div class="image-tags">
+                <span class="tag">Человек</span>
+                <span class="tag">Не актуально</span>
+            </div>
+        </div>
+    </article>
+<article class="image-card" data-category="city">
+        <div class="card-image">
+            <img src="lmages/sixseven.png" 
+                 alt="sixseven"
+                 class="gallery-img"
+                 loading="lazy">
+            <div class="image-overlay">
+                <button class="like-btn" data-id="2">
+                    <i class="far fa-heart"></i>
+                    <span class="like-count">0</span>
+                </button>
+                <button class="zoom-btn">
+                    <i class="fas fa-expand"></i>
+                </button>
+            </div>
+        </div>
+        <div class="card-content">
+            <h3 class="image-title">SixSeveen!!!</h3>
+            <p class="image-date"><i class="far fa-calendar"></i> 67 марта 2067</p>
+            <p class="image-description">67 67 67 67 67 67 67 67 67 67 67 67 67</p>
+            <div class="image-tags">
+                <span class="tag">Человек</span>
+                <span class="tag">Актуальные</span>
+            </div>
+        </div>
+    </article>
+<article class="image-card" data-category="city">
+        <div class="card-image">
+            <img src="lmages/privitSofiiko.jpeg" 
+                 alt="sixseven"
+                 class="gallery-img"
+                 loading="lazy">
+            <div class="image-overlay">
+                <button class="like-btn" data-id="2">
+                    <i class="far fa-heart"></i>
+                    <span class="like-count">0</span>
+                </button>
+                <button class="zoom-btn">
+                    <i class="fas fa-expand"></i>
+                </button>
+            </div>
+        </div>
+        <div class="card-content">
+            <h3 class="image-title">Absizee</h3>
+            <p class="image-date"><i class="far fa-calendar"></i> 7 января 2026</p>
+            <p class="image-description">чел которого знают не все, но должны, челоек кружочки которого в тгк пугают....</p>
+            <div class="image-tags">
+                <span class="tag">Нейросеть</span>
+                <span class="tag">Актуальные</span>
+            </div>
+        </div>
+    </article>
+        </div>
+        
+        <aside class="gallery-info">
+            <h3><i class="fas fa-lightbulb"></i> Интересный факт</h3>
+            <p>Чем чаще ты вникаешь в новые мемы и тренды тем быстрее у тебя разлогается мозг</p>
+        </aside>
+    </main>
+
+    <footer class="gallery-footer">
+        <div class="footer-content">
+            <p>&copy; <span id="current-year">2026</span> Тимофей. Все права защищены.</p>
+            <p class="js-status">JavaScript загружен и работает!</p>
+        </div>
+    </footer>
+
+    <!-- ПОДКЛЮЧЕНИЕ JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
